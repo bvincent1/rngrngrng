@@ -1,6 +1,7 @@
 ---
 title: temple bells
 description: Kane gets a report from Ziatovsicsh and Knopp
+question: how does this move the plot forwards??? Why am I interested???
 ---
 
 > UNII Corps log date 2327-09-31-1734 6h earlier

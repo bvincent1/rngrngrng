@@ -5,20 +5,22 @@ description: A peak into Del's past, concluding with Dreamweaver's intro
 
 > UNII Corps log date `unknown`
 
-"L ninety-nine, there's a cargo hauler coming down the trail. Acknowledge." He whispered into his mike.
+<!-- TODO remove numbers, only squads have numbers -->
+
+"O'Delt here, there's a cargo hauler coming north, up the trail. Acknowledge." He whispered into his mike.
 
 **Tick. Tick.**
 
 The acknowledgements were always twice. Negatives were once. Two was good, one was bad. That was the rule. O'Delt never
-really thought about why it was, that was just the way it had always been. He was laying in a divot beside the road,
-doing his best to blend in with the scrub and garbage that gathered around him. The smell was terrible, but he stomached
-it. He had stomached a lot worse for his team, so this was nothing. He was facing the wrong way to see it coming, but he
-could hear it. He did not move his head. He just waited. After a few seconds, he felt, rather saw the cargo hauler
-rumble past. Six large worn tires crunching on gravel and pebbles, whining electric transmission, and something inside
-banging rhythmically away. It passed just a few feet from his head, the driver completely unaware he was even there.
+really thought about why, that was just what he had been taught. He was laying in a divot beside the road, doing his
+best to blend in with the scrub and garbage that gathered around him. The smell was terrible, but he stomached it. He
+had stomached a lot worse for his team, so this was nothing. He was facing the wrong way to see it coming, but he could
+hear it. He did not move his head, he just waited. After a few seconds, he felt, rather saw the cargo hauler rumble
+past. Six large, and worn tires crunched on gravel and pebbles. The whining electric transmission, and something inside
+banged rhythmically away. It passed just a few feet from his head, the driver completely unaware he was even there.
 O'Delt could not see them, but he did not need to. They were not the target. They were just some nobody making a
 delivery, or a pickup, or whatever. He waited and watched as the big lumbering hauler, slowly passed him by. He could
-see mud and dirt splattered across the side, deep scratches up and down the metal doors and siding, and bumpers bent out
+see mud and dirt splattered across the side, deep scratches up and down the metal doors and siding, bumpers bent out
 of - then back into shape. The tires were almost bald on the edges, and he thought it might slip on a corner and slide
 into the ditch. _More beat-up than Etaski._ He chuckled to himself at that one.
 
@@ -28,15 +30,15 @@ very edge of some corporate town with nothing but desert to their back. Flat tra
 various heaps of junk and in some cases actual shit. This place was a dumping ground. Nobody would bother coming here,
 which was just the Lost kind of style. He watched as the tires angled for the corner and acknowledge the driver's
 decision to take the corner tight and cut off any traffic coming the other way. Slowly but surely the bent metal box
-wound it's way back and forth, following the trail as best it could, until it faded away, past the mounds of refuse and
+wound its way back and forth, following the trail as best it could, until it faded away, past the mounds of refuse and
 piles of waste past where he could watch, but still within their operations site. Several minutes passed.
 
-"L fifty four. Hauler's outside the killbox. Acknowledge." A man's voice crackled over the comms.
+"Etaski here. Hauler's outside the perimeter. Acknowledge." A man's voice crackled over the comms.
 
 **Tick. Tick.**
 
-O'Delt let out a sign he did not notice he had been holding. All this work just so they could keep going. This was
-probably the six'th town he had seen in the last few months, but it was hardly different from the others. Slowly O'Delt
+O'Delt let out a sigh he did not notice he had been holding. All this work just so they could keep going. This was
+probably the sixth town he had seen in the last few months, but it was hardly different from the others. Slowly O'Delt
 turned his head until he could see the lights blinking on towers in the far off distance. He watched as the smoke and
 soot from warehouse towers and manufactory stacks rose steadily to choke out the sunlight. The whole city was littered
 with stacks, each one working to power or refine some resource into something else. He had heard that this city was a
@@ -52,7 +54,7 @@ wallow in the same mistakes, the same problems, and same cycle. That would have 
 leave. Surely there was nothing worth a damn that was keeping them here. Surely they could see that they would be
 trapped.
 
-"L forty two. Concrete valor." A another voice crackled, fainter this time, over the com net.
+"DeKap. Concrete valor." Another voice crackled, fainter this time, over the com net.
 
 The infiltration team had found their target and were calling it in. O'Delt felt a small rush, and shifted just
 slightly. He tapped his shortened assault rifle, tucked firmly next to his chest and protruding under his arm. He did
@@ -93,15 +95,15 @@ confident. Maybe it had finally caught up with them.
 This was who he had wanted to hear. Alphason. Their commander. Their leader. Some even said their best. He had been the
 one who had banded them all together and turned them into who they were today.
 
-"Thirty-two! We've been ambushed! Twenty-one sent up the flare, and we only just got out!"
+"Zetes here! We've been ambushed! DeKapp sent up the flare, and we only just got out!"
 
 O'Delt recognized Zetes' voice over to comms.
 
-"Sixty-two and fifty-one booth took rounds! We're in transit!"
+"Tokolov and Lechii both took rounds! We're in transit!"
 
-That was bad. Takolov and Lechii were down.
+That was bad.
 
-"We lost twenty-one." Zetes' voice lowered. "MIA."
+"We lost DeKapp." Zetes' voice lowered. "MIA."
 
 O'Delt felt that loss in his gut. In his head, he rationalized that DeKapp was just missing. That he would show up
 somewhere later. He was a legendary scout and he had come back from impossible odds before. O'Delt pushed his worries
@@ -109,8 +111,12 @@ deep down. He tried to focus on himself.
 
 "Over." Zetes' voice crackled over the comms.
 
-"One acknowledges. Meet up at rally point two. Exactly relentless. Acknowledge." Alphason's steely voice crackled over
-the comms.
+"Alphason acknowledges. Meet up at rally point two. Exactly relentless. Acknowledge." Alphason's steely voice crackled
+over the comms.
+
+**Tick. Tick.**
+
+**Tick. Tick.**
 
 **Tick. Tick.**
 
@@ -125,11 +131,11 @@ not remember if he had thought to pack it up like he was supposed to or not. Too
 sending a message back, but he would get chewed for sure if he broke comms. It was not dire yet. Maybe they would have
 time.
 
-"Fifth squad, and second squad, rally two. The rest rally 1, palace universe." Alphason's voice rang clear again.
+"Fifth squad, and second squad, rally two. The rest rally one, palace universe." Alphason's voice rang clear again.
 
 That was it. They had their orders. His squad had been ordered to support the infiltration team, and the others had been
 order to pack up. They were going to hit hard, and then leave fast. His squad, fifth had been on the far edge of the
-site, next to third squad. They were not the closest but they would be the best positioned to fold into the corpos and
+site, next to third squad. They were not the closest, but they would be the best positioned to fold into the corpos and
 chew them up from another angle.
 
 "fifth squad! sepulcher casting!"
@@ -171,7 +177,7 @@ One obstacle after the other, he charged forwards. Out of the corner of his eye 
 matching his pace, but angling for a more direct route in line with the remains of a gravel road. They kept pace
 together, loosely u shaped, with a second line behind that.
 
-"99, get up front, on our north side. I wanna know what we're running into." Lamb barked over the squad comm.
+"O'Delt, get up front, on our north side. I wanna know what we're running into." Lamb barked over the squad comm.
 
 "Acknowledge." O'Delt responded.
 
@@ -181,11 +187,11 @@ He quickened his pace, and angled to cross in front of them.
 
 "Kid's got fresh legs, should make it in not time!"
 
-"Kid."
+_Kid._
 
-He hated being know as the kid. He funneled that mild rage to push himself faster. It was only a few more strides before
-he made the edges of habitable dwellings, lean-to shacks, and threadbare tarps strung over boxes. He immediately lost
-sight of his squad, but he trusted them to keep direction. Despite their jeering, he was still proud to get this
+He hated being known as the kid. He funneled that mild rage to push himself faster. It was only a few more strides
+before he made the edges of habitable dwellings, lean-to shacks, and threadbare tarps strung over boxes. He immediately
+lost sight of his squad, but he trusted them to keep direction. Despite their jeering, he was still proud to get this
 opportunity, and he was determined to do right by them. The slum quickly upgraded to shanty town and he soon found
 himself jogging past civilians. None of them gave him a second look, and a few even darted for cover in whatever holes
 they could find. His black outfit, served him the dual purpose of blending in out in the wastes, and here in the city.
@@ -271,9 +277,9 @@ his cover and saw the troops fanning out into the street. They had not yet finis
 a lot of them and that it was now or never. O'Delt stood up again and took aim the transport hatch, hopping to catch as
 many of them flat footed as he could.
 
-**brrrrttttttttttttt, ping pppppppping**
+**brrrrttttttttttttt, CLICK PING**
 
-He tried to should the recoil as best he could, but a few shots went wide. Once he recovered, he saw a number of
+He tried to shoulder the recoil as best he could, but a few shots went wide. Once he recovered, he saw a number of
 troopers had gone down, and some were left stumbling. They had heavy armor on that, in addition to their heads and
 chest, covered their arms and legs. O'Delt worried that he had bitten off more than he could chew, but he ducked down to
 reload again. No sooner had he ducked, did he hear shots ring out from down the street and even a pair of metallic pings
@@ -406,7 +412,7 @@ himself relax slightly.
 "We loose something?" Lamb yelled worriedly over the comms.
 
 "Just getting some air." Epsis yelled back at him through the cab slot. She was half crouched, half standing in the
-opening, head barely pocking out, watching their progress and taking in the rare chance to enjoy a view.
+opening, head barely poking out, watching their progress and taking in the rare chance to enjoy a view.
 
 Despite the narrow street they made much better time with the addition of their stolen transport. Ximinez swerved
 several times, bumping squad members into each other, trying to avoid piles of trash, debris, and abandoned rust heaps.
@@ -439,18 +445,18 @@ O'Delt casually shrugged his arm, trying to play it off.
 
 "Here, tap that leak kid" Zeke said while fishing a roll of gauze out from a pouch and handing it to him.
 
-O'Delt took it and quietly thanked him. He awkwardly fumbled for a a few minutes trying to get his arm out his sleeve,
-and then tie the gauze one handed. Nobody offered to help, but he would have been embarrassed if they had asked. This
-was one of those quiet moments that reminded him of the tiny differences between him and the rest that sometimes created
+O'Delt took it and quietly thanked him. He awkwardly fumbled for a few minutes trying to get his arm out his sleeve, and
+then tie the gauze one-handed. Nobody offered to help, but he would have been embarrassed if they had asked. This was
+one of those quiet moments that reminded him of the tiny differences between him and the rest that sometimes created
 huge rifts. How sometimes they looked at him differently than they did each other. He could never tell if it was pity,
-remorse, or somber reminiscing but it left him feeling anxious regardless. He finished up and tossed the rest back to
+remorse, or somber reminiscing, but it left him feeling anxious regardless. He finished up and tossed the rest back to
 Zeke. Putting his jacket back on made him feel a bit better, and the squad got back to checking their own gear.
 
 There were loud honks coming from outside as Ximinez and Lamb navigated. The jostling had decreased to a gentle swaying.
 
 "Hey guys, switch to command comms." Someone from the front half whispered.
 
-O'Delt paused, but the rest of them all did so immediately and he watched as their faces went sour. The mood had gone
+O'Delt paused, but the rest of them all did so immediately, and he watched as their faces went sour. The mood had gone
 from cheery to dark in a heartbeat, and he was certain he could guess why. O'Delt twisted the knob back to the command
 channel.
 
@@ -728,4 +734,4 @@ overlapping in a torrent. He felt himself begin to pitch forwards into the blood
 "We will survive this. We will survive everything. And through us, you will to. That is our goal, that is why we will
 win. We survive. We evolve. We are dreamweaver."
 
-O'Delt felt his face collide with the mud, the blood, and the end. Unconsciousness took him
+O'Delt felt his face collide with the mud, the blood, and the end. Unconsciousness took him.

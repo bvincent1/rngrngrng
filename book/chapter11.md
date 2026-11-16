@@ -440,7 +440,7 @@ His words did not comfort her. She felt hopelessly out of her depth and drained.
 purpose built to keep this kind of problem under control. She was confident the alarms would start blaring any minute,
 and they would be swarmed by guards, gassed, and shipped off with all the rest.
 
-"O'Rhynn! I got a gap in the lift doors. I'll need help open'in it." A far off voice yelled. Andrea felt her mood
+"O'Rhonn! I got a gap in the lift doors. I'll need help open'in it." A far off voice yelled. Andrea felt her mood
 improve slightly. Del hauled her to her feet, but kept his grip on her shoulders.
 
 "See! We're getting out of here!" Del said, emphasizing the last word.
@@ -462,7 +462,7 @@ stopping power to make up for cartridge size. She saw Del suppress a smile, and 
 
 Andrea hopped he was being sincere as she watched him tuck it into his belt behind his back.
 
-Past them, the prison was a whirlwind of activity. O'Rhynn had pried loose a piece of metal piping from somewhere, and
+Past them, the prison was a whirlwind of activity. O'Rhonn had pried loose a piece of metal piping from somewhere, and
 was jogging towards the lift. Tokolov, and Sigs were busy stripping the guard's suit and pockets. Hector had wandered to
 one of the open cells and was looking inside, muttering to himself.
 
@@ -475,9 +475,9 @@ doing her best time towards it. She arrived just as they wedged their makeshift 
 
 "Fuck off." She said, accidentally more harshly than she meant it.
 
-She heard O'Rhynn chuckle quietly then, with a grunt, she watched as they strained to separate the doors at the seam in
+She heard O'Rhonn chuckle quietly then, with a grunt, she watched as they strained to separate the doors at the seam in
 the middle. Andrea couldn't fathom what had caused the doors to malfunction, nor could she justify the strange and alien
-powers that Hector seemed to be able to summon at will. _But bye god are they useful._ O'Rhynn grunted and strained with
+powers that Hector seemed to be able to summon at will. _But bye god are they useful._ O'Rhonn grunted and strained with
 effort, while Munroe struggled for finger purchase in the crack that had just started to form. Slowly Andrea watched as
 a gap formed, and the hot air of the holding floor rushed into the cold and darkened elevator shaft. She felt a figure
 brush past her as Del jumped in to help Munroe. He grunted and pulled along with them, clearly putting all his might
@@ -492,16 +492,16 @@ awkwardness. Just combined effort achieving together what would've been impossib
 loneliness as she considered how little she trusted any of her co-workers or even her boss. _I don't think I even trust
 my family this much._
 
-With the gap wide enough to fit sideways, O'Rhynn wedged the makeshift lever length weighs between the doors, holding
+With the gap wide enough to fit sideways, O'Rhonn wedged the makeshift lever length weighs between the doors, holding
 them apart without any more effort on their part. All three of them had worked up a sweat and Andrea saw them all
 exchange a look. She stiffened, involuntarily assuming that they were making some inside joke about her, but then
 Tokolov jogged up from behind her and interrupted them.
 
 "We've cleaned up, Sig's got the battery pack. Figure we could use it to get the lift moving." Tokolov said.
 
-"Good. Kid, check the shaft." O'Rhynn said gruffly, nodding to the gap.
+"Good. Kid, check the shaft." O'Rhonn said gruffly, nodding to the gap.
 
-Del paused for a fraction of a second, eying the much larger O'Rhynn. It only lasted a second, maybe a fraction of one,
+Del paused for a fraction of a second, eying the much larger O'Rhonn. It only lasted a second, maybe a fraction of one,
 but Andrea felt like a whole roaring argument had been had between these two during that time. She didn't know the
 pecking order in this new team of theirs, but clearly Del had some thoughts that he was not voicing. Del broke away from
 his stare and ducked under the bar, and leapt down into the shaft. Andrea didn't hear any landing, and for a split
@@ -517,21 +517,21 @@ emotionally, trying to confirm what she assumed to be professional detachment. _
 inside her mental vault where she kept those feelings and mentally confirmed that these two had been properly filed
 away. Satisfied, she returned to the task at hand and went to traverse the gap.
 
-"Hold up." O'Rhynn held up a hand.
+"Hold up." O'Rhonn held up a hand.
 
 Andrea paused a heartbeat, debating how to discard this stranger's unfounded concern for her safety. A split second
 later two quick whistles echoed from the shaft. _Of course._ She shook her head at the simplicity. Del had re-used his
 little ex-company's code in their group. _At least now I know better._ Andrea smirked and thought to file that little
 tip away for the future.
 
-"Now you're good." O'Rhynn said.
+"Now you're good." O'Rhonn said.
 
 He nonchalantly waved her through. She paused to check on Hector, and saw he was slowly wandering their way. Not a
 moment later, she heard a low whine as a set of speakers crackled to life. The noise was jagged and disjointed, too weak
 to be a proper alarm, but too distinct to be anything else. The noise left her feeling uneasy and apprehensive, more-so
 than she already was. Clearly Hector's trick had fried more than just the suit.
 
-"Move it Hector!" She yelled at him, before shoving past O'Rhynn and leaping into the cold black of the lift shaft.
+"Move it Hector!" She yelled at him, before shoving past O'Rhonn and leaping into the cold black of the lift shaft.
 There was a heartbeat of free fall in that moment. The familiar weightlessness feeling of falling, combined with the
 cold darkness that left her feeling at peace. That brief respite was the most positive feeling she had experienced sine
 the start of this breakneck journey. At like all things, it vanished a moment later. She landed hard, and felt the
@@ -622,7 +622,7 @@ finally put meaning and words to the yelling.
 
 "Did you get the door?" She thought she heard Tokolov ask.
 
-"It's closed." The gruff response of O'Rhynn came.
+"It's closed." The gruff response of O'Rhonn came.
 
 "It's coming free! One last pull!" grunted Sigs again.
 
@@ -641,8 +641,8 @@ crumpled shape of the grating, with one of them, Tokolov, standing over it.
 The man above Del stopped, hesitated, and then quickly trotted towards the two working on the lift controls. Andrea saw
 a pained look in his old, tired eye, and she felt worry bubble up into her chest again. Try as she might, she could not
 help herself anymore. She was spent. Keeping everything locked away was impossible now. She was at the mercy of her own
-emotions. She watched O'Rhynn bend down over the crumpled heap, and she thought she saw movement. There was an exchange
-of words between them that she could not make out, and a moment later she saw Del raise a hand and O'Rhynn hoist him up
+emotions. She watched O'Rhonn bend down over the crumpled heap, and she thought she saw movement. There was an exchange
+of words between them that she could not make out, and a moment later she saw Del raise a hand and O'Rhonn hoist him up
 gingerly. As soon as he was on his own two feet, Andre felt the tension in her gut fade away. It returned a moment later
 when she heard a deafening thud come from the doors half a floor above them. She looked up and thought she saw a dent in
 them, but the constant dancing shapes from her light and the hustling activity made it impossible to tell.
@@ -661,14 +661,14 @@ praised them now for their hoarding mentality.
 Andrea felt a hand on her shoulder, and she managed to slowly rise to her full height. She expected it to be Del, but it
 was the tall one, O'Rhyyn.
 
-"Don't think I got a chance to introduce myself." He said nonchalantly. "I'm O'Rhynn."
+"Don't think I got a chance to introduce myself." He said nonchalantly. "I'm O'Rhonn."
 
 Another loud bang from the door interrupter her. With the light steady now, she definitely saw a bulge in the sturdy
 metal.
 
 "Intros later, get out first." She said, shouldering away his hand.
 
-"Fair 'nough. Sigs, what's our status?" O'Rhynn shouted, and Andrea saw he had the pipe, now awkwardly crooked, in his
+"Fair 'nough. Sigs, what's our status?" O'Rhonn shouted, and Andrea saw he had the pipe, now awkwardly crooked, in his
 other hand.
 
 "Give us a minute. We're gonna release the mag locks on the lift."
@@ -716,7 +716,7 @@ best to tell if anything was broken through only breathing. Her knees were sendi
 and her cramped hands were foul with dirt and grease. All around her, she heard groans and shuffling as the others
 twitched and breathed deeply.
 
-"Sound off." One of them groaned, O'Rhynn from the gruff tone.
+"Sound off." One of them groaned, O'Rhonn from the gruff tone.
 
 "Sigs"
 
@@ -779,12 +779,12 @@ low, unenergetic, and familiar hum came a confidence that she desperately needed
 
 "I'll take point, don't worry" She said, striding forwards with her practiced smooth and effortless gait.
 
-"Hold up." O'Rhynn said.
+"Hold up." O'Rhonn said.
 
 Andrea paused.
 
 "O'Delt, you're the scout. You take point. Me and Munroe will follow up. Tokolov, keep our guests a comfortable distance
-behind us." O'Rhynn said with an authoritative air.
+behind us." O'Rhonn said with an authoritative air.
 
 "Hang on, who put you in charge!" Andrea went to argue, then paused when Del held up a hand.
 
@@ -811,12 +811,12 @@ like a darker color than what she had seen upstairs.
 "So are you all from the same 'squad'?" She said, trotting off towards the back of the room, the direction the others
 had gone.
 
-"No." Tokolov said curtly, matching her pace. "I'm from 1st squad, O'Rhynn and Munroe are from 3rd, and Sigismund is
+"No." Tokolov said curtly, matching her pace. "I'm from 1st squad, O'Rhonn and Munroe are from 3rd, and Sigismund is
 from 4th." Then he paused. "Was, at least. We were. O'Delt was from 6th."
 
 "Huh." Andrea chuckled softly. "So why aren't you in charge? Clearly you're going by numbers."
 
-"Well, so far I don't really wanna be. O'Rhynn might be difficult, but he's gotten us this far. Seen some tough times."
+"Well, so far I don't really wanna be. O'Rhonn might be difficult, but he's gotten us this far. Seen some tough times."
 
 His gruff and wizened voice trailed off. Andrea saw him angle away out of the corner of her eye, and she quietly
 considered ignoring him. The lights overhead were so dimmed as to be nonexistent, and she had mostly been using the
@@ -1150,7 +1150,7 @@ darkness.
 rest of them file into the dark and suddenly herself in a dark, damp, and dirty concrete tunnel. Despite only two
 directions to go, Andrea felt hesitant to pick their direction. She ducked around the edge, just next to the cusp of the
 heavy metal door. She found what she was looking for, a control panel, exactly opposite the inside of the room. One
-after the other, Del's team flooded the tunnel, until it was only the two of them Del, and O'Rhynn left. She heard
+after the other, Del's team flooded the tunnel, until it was only the two of them Del, and O'Rhonn left. She heard
 gunfire blaze away, and a moment later both figures dived headfirst into the trough just bellow them all at the center
 of the tunnel. Andrea quickly punched in the code, and to her unyielding satisfaction, the doors were only open a sliver
 now just as a barrage of belt fed gunfire stitched up the floor into the metal with loud clangs. Andrea used the last of
